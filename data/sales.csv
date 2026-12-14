@@ -1,0 +1,21 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Discount,Payment_Mode
+1001,2026-12-01,Cold Coffee,Beverage,2,120,20,UPI
+1002,2026-12-01,Cappuccino,Beverage,1,150,0,Cash
+1003,2026-12-01,Sandwich,Food,2,100,10,Card
+1004,2026-12-02,Tea,Beverage,3,40,0,UPI
+1005,2026-12-02,Burger,Food,2,130,20,Cash
+1006,2026-12-02,Cold Coffee,Beverage,1,120,0,UPI
+1007,2026-12-03,Cappuccino,Beverage,2,150,20,Card
+1008,2026-12-03,Sandwich,Food,1,100,0,UPI
+1009,2026-12-03,Tea,Beverage,4,40,0,Cash
+1010,2026-12-04,Burger,Food,1,130,0,Card
+1011,2026-12-04,Cold Coffee,Beverage,3,120,30,UPI
+1012,2026-12-04,Cappuccino,Beverage,1,150,0,Cash
+1013,2026-12-05,Sandwich,Food,3,100,20,UPI
+1014,2026-12-05,Tea,Beverage,2,40,0,Cash
+1015,2026-12-05,Burger,Food,2,130,10,Card
+1016,2026-12-06,Cold Coffee,Beverage,2,120,0,UPI
+1017,2026-12-06,Cappuccino,Beverage,2,150,30,Card
+1018,2026-12-06,Sandwich,Food,2,100,0,Cash
+1019,2026-12-07,Tea,Beverage,5,40,0,UPI
+1020,2026-12-07,Burger,Food,3,130,30,Cash
